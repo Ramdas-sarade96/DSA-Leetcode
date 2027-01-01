@@ -31,6 +31,7 @@ and become better at problem solving every day.
 ## Array
 |  |
 | ------- |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0724-find-pivot-index](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/0739-daily-temperatures) |
 ## Stack
