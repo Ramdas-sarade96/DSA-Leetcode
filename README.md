@@ -49,6 +49,7 @@ and become better at problem solving every day.
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3174-clear-digits](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/3174-clear-digits) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Counting
@@ -71,4 +72,8 @@ and become better at problem solving every day.
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/0724-find-pivot-index) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Ramdas-sarade96/DSA-Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
